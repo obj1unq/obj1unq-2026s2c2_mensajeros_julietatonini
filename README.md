@@ -16,7 +16,7 @@ El precio de un paquete depende del destino a dónde será entregado.
 
 Se pide:
 - saber el precio del paquete
-- marcar que el paquete se ha pagado
+- marcar que el paquete se ha pagado //!ACA 
 
 **Algunas pruebas**
 - preguntarle el precio al paquete, que contestará 500 o 150 según el destino a donde se envía

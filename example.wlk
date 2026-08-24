@@ -14,6 +14,10 @@ object paquete{
 		estaPago = pago
 	}
 
+	method puedeSerEntregadoPorEn(persona, destino){
+		return self.estaPago() && destino.puedePasar(persona)
+	}
+
 }
 
 
@@ -25,8 +29,8 @@ object matrix{
 		return 500
 	}
 
-	method puedePasar(persona, paquete){     // acá tengo que corroborar que el paquete este pago?
-		return persona.puedeLlamar() && paquete.estaPago()
+	method puedePasar(persona){     // acá tengo que corroborar que el paquete este pago?
+		return persona.puedeLlamar() 
 	}
 }
 
@@ -38,8 +42,8 @@ object puenteBrooklyn{
 		return 150
 	}
 
-	method puedePasar(persona, paquete){
-		return persona.peso() <= 1000 && paquete.estaPago()
+	method puedePasar(persona){
+		return persona.peso() <= 1000 
 	}
 }
 
